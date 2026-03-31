@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="bg-orb orb1"></div>
+  <div class="bg-orb orb2"></div>
+  <div class="bg-orb orb3"></div>
+
+  <div class="container">
+
+    <div class="header">
+      <div class="header-badge">Live Weather</div>
+      <h1>Sky<span>Cast</span></h1>
+      <p class="header-sub">Real-time weather for any city</p>
+    </div>
+
+    <div class="search-wrap">
+      <div class="search-row">
+        <div class="search-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </div>
+        <input type="text" id="cityInput" placeholder="Search city..." />
+        <button id="searchBtn">Search</button>
+      </div>
+    </div>
+
+    <div class="error-msg" id="errorMsg">
+      <span class="error-icon">✕</span>
+      City not found. Please try again.
+    </div>
+
+    <div id="result">
+
+      <div class="weather-main">
+        <div class="weather-left">
+          <p id="cityName">—</p>
+          <div class="temp-row">
+            <span id="temperature">—</span>
+            <span class="deg">°C</span>
+          </div>
+          <p id="description">—</p>
+        </div>
+        <div class="weather-right">
+          <img id="weatherIcon" src=""/>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">💧</div>
+          <div class="stat-info">
+            <div class="stat-label">Humidity</div>
+            <div class="stat-value" id="humidity">—<span>%</span></div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🌡️</div>
+          <div class="stat-info">
+            <div class="stat-label">Feels Like</div>
+            <div class="stat-value" id="feelsLike">—<span>°C</span></div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🔼</div>
+          <div class="stat-info">
+            <div class="stat-label">Max Temp</div>
+            <div class="stat-value" id="tempMax">—<span>°C</span></div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🔽</div>
+          <div class="stat-info">
+            <div class="stat-label">Min Temp</div>
+            <div class="stat-value" id="tempMin">—<span>°C</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
